@@ -1,0 +1,1 @@
+explicação detalhada e didática sobre o que é Git e para que serve
