@@ -1,50 +1,14 @@
-🔄 Criar e Resolver Pull Requests (PR)
-O Pull Request (PR) é uma forma de propor mudanças em um repositório. Ele permite que outras pessoas revisem, discutam e aprovem antes de integrar o código à branch principal.
+Como contribuir com um Pull Request
+Se você quer colaborar com um projeto, mas não tem acesso direto ao repositório original, não tem problema — o processo é simples e eficiente.
 
-✅ Como Criar um Pull Request
-Crie uma nova branch para trabalhar em uma funcionalidade ou correção.
-Exemplo: git checkout -b nova-funcionalidade
+Comece criando um fork do repositório. Esse fork é uma cópia completa do projeto que fica na sua conta, onde você pode trabalhar sem interferir no original. Depois, faça o clone desse fork para sua máquina local. Basta usar o comando git clone seguido da URL do seu repositório.
 
-Faça suas alterações no código e salve normalmente.
+Com o projeto na sua máquina, o próximo passo é criar uma nova branch — é nela que você vai concentrar todas as suas mudanças. No terminal, navegue até a pasta do projeto e execute git checkout -b nome-da-sua-branch para criar e mudar para a nova branch.
 
-Adicione e faça commit das mudanças.
-Exemplo:
-git add .
-git commit -m "Adiciona nova funcionalidade de cadastro"
+Agora você pode fazer as alterações que quiser: corrigir bugs, adicionar funcionalidades, melhorar a documentação, entre outros. Quando terminar, salve as mudanças com git add e git commit, escrevendo uma mensagem que resuma bem o que foi feito.
 
-Envie a branch para o repositório remoto.
-Exemplo: git push origin nova-funcionalidade
+Em seguida, envie sua branch para o seu repositório no GitHub (ou GitLab) com git push -u origin nome-da-branch.
 
-Acesse o GitHub (ou outro serviço como GitLab/Bitbucket) e vá até o repositório.
+A última etapa é criar o Pull Request. Vá até seu repositório online, clique na aba “Pull Requests” e escolha a opção para abrir um novo. Compare sua branch com a principal do projeto original (geralmente chamada de main ou master) e preencha as informações: dê um título claro, explique o que foi feito e por que, e envie sua proposta.
 
-O GitHub normalmente mostrará um botão para "Compare & Pull Request". Clique nele.
-
-Escreva um título claro e uma descrição explicando o que foi feito.
-Exemplo:
-
-Título: Adiciona funcionalidade de cadastro de usuário
-
-Descrição: Essa PR implementa a tela e validações do cadastro de usuário.
-
-Clique em "Create Pull Request".
-
-🔧 Como Resolver (Revisar e Mesclar) um Pull Request
-Acesse o repositório e vá até a aba "Pull Requests".
-
-Clique no PR que deseja revisar.
-
-Leia a descrição, veja os arquivos modificados e, se necessário, comente com dúvidas ou sugestões.
-
-Se tudo estiver certo, clique em "Merge pull request" para unir o código à branch principal (geralmente main ou master).
-
-Depois de fazer o merge, o GitHub dá a opção de deletar a branch usada no PR, para manter o repositório organizado.
-
-💡 Dicas Importantes
-Sempre crie PRs em branches separadas da main.
-
-Faça commits claros e com mensagens explicativas.
-
-Use PRs como forma de revisar o código antes de integrá-lo.
-
-Nunca faça commit direto na main sem revisão (em projetos colaborativos).
-
+Agora é só aguardar a revisão do time responsável. Se estiver tudo certo, suas contribuições poderão ser integradas ao projeto!
